@@ -1,9 +1,11 @@
 # Dott.ssa Simona Carniato, mockup
 
-Proposta di restyling per il sito della Dott.ssa Simona Carniato, psicologa psicoterapeuta (Treviso e online). Pagina statica, nessuna dipendenza.
+Proposta di pagina per il workshop di mindfulness e il ritiro mindfulness yoga della Dott.ssa Simona Carniato. Pagina statica, nessuna dipendenza, `noindex`. Non è il sito ufficiale.
 
-Testi, prezzi, titoli, recensioni (estratti), foto e logo provengono da simonacarniato.com e sono da confermare con la dottoressa. Non è il sito ufficiale; la pagina è marcata `noindex`.
+Logo, contatti e contenuti sulla mindfulness provengono da simonacarniato.com. La descrizione del ritiro è una bozza. Date, luoghi, programma e quote sono da definire con la dottoressa.
 
-I pittogrammi sono ridisegnati in SVG a partire da quelli già usati sul suo sito.
+Foto:
+- `hero.webp`, `simona-scrivania.webp`, `og.jpg`: dal sito attuale della dottoressa.
+- `workshop.webp` (7596953), `ritiro.webp` (10233596), `cielo.webp` (37040051): Pexels, a scopo illustrativo. Non ritraggono eventi della dottoressa.
 
-Font: Lexend (SIL OFL 1.1), self-hosted in `fonts/`.
+Font (SIL OFL 1.1): Vidaloka, Lato, self-hosted in `fonts/`.
